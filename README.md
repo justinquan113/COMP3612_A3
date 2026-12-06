@@ -18,4 +18,16 @@
 
 ## Test Links
 
+- https://comp3612-a3-c8b3.onrender.com/api/paintings
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/441
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/gallery/4
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/artist/114
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/year/1800/1900
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/title/madonna
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/color/Anzac
+- https://comp3612-a3-c8b3.onrender.com/api/artists
+- https://comp3612-a3-c8b3.onrender.com/api/artists/France
+- https://comp3612-a3-c8b3.onrender.com/api/galleries
+- https://comp3612-a3-c8b3.onrender.com/api/galleries/USA
+
 
