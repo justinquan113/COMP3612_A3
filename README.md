@@ -19,15 +19,24 @@
 ## Test Links
 
 - https://comp3612-a3-c8b3.onrender.com/api/paintings
-- https://comp3612-a3-c8b3.onrender.com/api/paintings/441
-- https://comp3612-a3-c8b3.onrender.com/api/paintings/gallery/4
-- https://comp3612-a3-c8b3.onrender.com/api/paintings/artist/114
-- https://comp3612-a3-c8b3.onrender.com/api/paintings/year/1800/1900
-- https://comp3612-a3-c8b3.onrender.com/api/paintings/title/madonna
-- https://comp3612-a3-c8b3.onrender.com/api/paintings/color/Anzac
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/433
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/43374534856
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/gallery/7
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/gallery/43374534856
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/artist/106
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/artist/43374534856
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/year/1850/1900
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/year/2200/2400
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/title/self
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/title/dfjkghdfkgh
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/color/NAPA
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/color/coffee%20bean
+- https://comp3612-a3-c8b3.onrender.com/api/paintings/color/kcvhvxchbkcj
 - https://comp3612-a3-c8b3.onrender.com/api/artists
-- https://comp3612-a3-c8b3.onrender.com/api/artists/France
+- https://comp3612-a3-c8b3.onrender.com/api/artists/Netherlands
+- https://comp3612-a3-c8b3.onrender.com/api/artists/sdfjjsdf
 - https://comp3612-a3-c8b3.onrender.com/api/galleries
-- https://comp3612-a3-c8b3.onrender.com/api/galleries/USA
+- https://comp3612-a3-c8b3.onrender.com/api/galleries/france
+- https://comp3612-a3-c8b3.onrender.com/api/galleries/kcvhvxchbkcj
 
 
