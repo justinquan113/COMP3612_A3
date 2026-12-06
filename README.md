@@ -1,5 +1,9 @@
 # COMP3612_A3
 
+## Overview
+
+This project is an API for querying paintings, artists and galleries. The data is returned in JSON format.
+
 ## API Endpoints
 
 | API endpoint | Description |
